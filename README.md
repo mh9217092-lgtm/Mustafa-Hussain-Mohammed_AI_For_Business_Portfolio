@@ -13,7 +13,7 @@ Visualization became another valuable skill. Creating charts and graphs helped m
 
 These projects have prepared me for real-world machine learning tasks by giving me hands-on experience with the full workflow, from defining a business problem and gathering data to cleaning it, building and evaluating models, and presenting the results. In a professional setting, data is often messy, goals can be unclear, and results must be explained to people without technical backgrounds. Working through these challenges in the course has given me confidence that I can approach similar problems in the workplace with a structured and thoughtful process. I also feel better equipped to recognize when AI is an appropriate solution and when its limitations or risks call for caution.
 
-Overall, this course strengthened both my technical abilities and my business perspective on artificial intelligence. I now see AI as a powerful tool that requires sound data practices, careful evaluation, and ethical responsibility to deliver meaningful results. I look forward to applying what I have learned to future projects and continuing to grow my skills in this rapidly evolving field<br>
+Overall, this course strengthened both my technical abilities and my business perspective on artificial intelligence. I now see AI as a powerful tool that requires sound data practices, careful evaluation, and ethical responsibility to deliver meaningful results. I look forward to applying what I have learned to future projects and continuing to grow my skills in this rapidly evolving field.<br>
 
 AI Statement (I have used gemini for error detection and understand the concept)
 Projects completed in this course:<br>
